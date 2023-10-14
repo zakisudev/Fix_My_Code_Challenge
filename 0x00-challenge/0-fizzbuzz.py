@@ -1,6 +1,7 @@
 #!/usr/bin/python3
 """ FizzBuzz
 """
+import utils.session
 import sys
 
 
